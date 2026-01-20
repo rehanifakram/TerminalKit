@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TerminalKit", "src\TerminalKit.csproj", "{DC413373-1EE5-42BB-83DB-BB2C59131466}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TerminalKit.Tests", "tests\TerminalKit.Tests.csproj", "{3F4B4FD3-6D99-49F0-814D-5D7029303295}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DC413373-1EE5-42BB-83DB-BB2C59131466}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DC413373-1EE5-42BB-83DB-BB2C59131466}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DC413373-1EE5-42BB-83DB-BB2C59131466}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DC413373-1EE5-42BB-83DB-BB2C59131466}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3F4B4FD3-6D99-49F0-814D-5D7029303295}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F4B4FD3-6D99-49F0-814D-5D7029303295}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F4B4FD3-6D99-49F0-814D-5D7029303295}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F4B4FD3-6D99-49F0-814D-5D7029303295}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
